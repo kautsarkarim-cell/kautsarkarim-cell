@@ -34,5 +34,3 @@ Building **local-first Edge AI systems**, **resilient production automation pipe
 - **Reproducible out of the Box:** Every flagship repository ships with Architectural Decision Records (`docs/architecture.md`), automated unit & security regression tests, GitHub Actions CI, and a 1-command zero-download `--demo`.
 
 ---
-
-Open to **Staff / Principal AI & Automation Systems** conversations (Europe / Switzerland / Global Remote) and high-leverage systems architecture collaborations → [Connect on LinkedIn](https://www.linkedin.com/in/kautsarmahdan/).
