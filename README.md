@@ -4,7 +4,6 @@
 
 Building **local-first Edge AI systems**, **resilient production automation pipelines**, and **pragmatic full-stack software**—engineered for zero unnecessary cloud spend, strict on-device privacy, and unattended reliability.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kautsarmahdan/)
 ![Focus: Edge AI & MLX/ONNX](https://img.shields.io/badge/Focus-Edge%20AI%20%28MLX%20%2F%20ONNX%29-111827?style=flat-square)
 ![Focus: Production Automation](https://img.shields.io/badge/Focus-Production%20Automation-059669?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/Open%20Source-MIT-3B82F6?style=flat-square)
@@ -32,5 +31,3 @@ Building **local-first Edge AI systems**, **resilient production automation pipe
 
 - **Privacy & Security by Design:** Zero hardcoded paths or secrets, `chmod 600` local state, `allow_pickle=False`, TarSlip-safe extraction, and static CI hygiene gates.
 - **Reproducible out of the Box:** Every flagship repository ships with Architectural Decision Records (`docs/architecture.md`), automated unit & security regression tests, GitHub Actions CI, and a 1-command zero-download `--demo`.
-
----
